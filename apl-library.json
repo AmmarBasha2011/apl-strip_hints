@@ -1,0 +1,20 @@
+{
+  "name": "strip_hints",
+  "package": "strip-hints",
+  "version": "1.0.0",
+  "title": "مكتبة strip_hints — مكتبة strip_hints للغة APL للغة APL",
+  "description": "مكتبة strip_hints للغة APL. كلمات عربية للغة APL تلف حزمة strip_hints.",
+  "entry": "strip_hints_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "strip-hints"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "strip_hints"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-strip_hints"
+}
