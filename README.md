@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة strip_hints للغة APL
 
 مكتبة strip_hints للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `strip_hints`.
